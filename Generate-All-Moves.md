@@ -5,6 +5,9 @@ int generate_all_moves(current_side, movesbuffer)  // returns total move counts 
 ```
 
 * Lets scan the whole board
+```C
+for (i = 0 ; i < 64; i++)
+```
 * Maybe a Switch statement to write relevant logic 
 ```C
 switch(board[i])
